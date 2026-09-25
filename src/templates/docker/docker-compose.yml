@@ -1,0 +1,26 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: {{PROJECT_NAME}}-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+    env_file:
+      - ./backend/.env
+{{DB_DEPENDS_ON}}
+  frontend:
+    build:
+      context: ./frontend
+    container_name: {{PROJECT_NAME}}-frontend
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    env_file:
+      - ./frontend/.env
+    depends_on:
+      - backend
+{{DB_SERVICE}}

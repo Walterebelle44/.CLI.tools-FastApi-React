@@ -1,0 +1,47 @@
+{
+  "name": "create-fastapi-react",
+  "version": "1.0.0",
+  "description": "Scaffold a FastAPI (Python) backend + React/TypeScript frontend monorepo in one command, with optional JWT auth, Docker, and testing setup.",
+  "type": "module",
+  "bin": {
+    "create-fastapi-react": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/**/*.test.js"
+  },
+  "keywords": [
+    "fastapi",
+    "react",
+    "typescript",
+    "scaffold",
+    "boilerplate",
+    "cli",
+    "generator",
+    "fullstack",
+    "python",
+    "docker"
+  ],
+  "author": "Walter",
+  "license": "MIT",
+  "dependencies": {
+    "@clack/prompts": "^0.7.0",
+    "commander": "^12.1.0",
+    "execa": "^9.3.0",
+    "picocolors": "^1.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_USERNAME/create-fastapi-react.git"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/create-fastapi-react#readme",
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/create-fastapi-react/issues"
+  }
+}
