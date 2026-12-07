@@ -16,13 +16,13 @@ npx create-fastapi-react mon-projet
 
 ## Fonctionnalités
 
-- 🚀 Génère un backend **FastAPI** structuré (routers, modèles SQLAlchemy, schémas Pydantic, config via `.env`) et un frontend **React + TypeScript** (via `npm create vite`), déjà reliés (CORS + client API)
-- 🔐 Authentification **JWT** en option (`/api/auth/register`, `/login`, `/me`, hash bcrypt via `passlib`)
-- 🐳 Génération d'un **docker-compose.yml** (backend, frontend, base de données)
-- 🧪 Setup de tests en option : **Pytest** côté backend, **Vitest** côté frontend
-- 🗄️ Choix de la base de données : SQLite ou PostgreSQL
-- 📦 Un exemple de ressource CRUD complet (`items`) pour démarrer directement avec un pattern qui marche
-- 💬 Prompts interactifs ou mode non-interactif avec flags
+-  Génère un backend **FastAPI** structuré (routers, modèles SQLAlchemy, schémas Pydantic, config via `.env`) et un frontend **React + TypeScript** (via `npm create vite`), déjà reliés (CORS + client API)
+-  Authentification **JWT** en option (`/api/auth/register`, `/login`, `/me`, hash bcrypt via `passlib`)
+-  Génération d'un **docker-compose.yml** (backend, frontend, base de données)
+-  Setup de tests en option : **Pytest** côté backend, **Vitest** côté frontend
+-  Choix de la base de données : SQLite ou PostgreSQL
+-  Un exemple de ressource CRUD complet (`items`) pour démarrer directement avec un pattern qui marche
+-  Prompts interactifs ou mode non-interactif avec flags
 
 ## Installation
 
